@@ -303,4 +303,4 @@ The idea is simple: we split the choice of the action and its evaluation. For th
 
 This reduces the overestimation and makes the learning more stable. It costs nothing more, because the two networks already exist in the baseline.
 
-In my framework, it is just one option in the config (`learning.DDQN.enabled`), and all the other hyperparameters stay the same as in the baseline.
+In my framework, it is just one option in the config (`learning.DDQN.enabled`), and all the other hyperparameters stay the same as the baseline.
