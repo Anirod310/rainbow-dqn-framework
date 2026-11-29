@@ -288,7 +288,7 @@ With this change, the agent no longer plateaus or collapses, and the results mat
 |Space Invaders | 1976 ± 893 | 676.35 | 1028 ± 100
 
 <u>Lesson learned</u>
-
+#MODIFICATION
 Hyperparameter names are not portable between frameworks. “Momentum” in a paper can refer to the decay of a running average, while the same word in a library refers to a different mechanism. When reproducing a paper, I now check the optimizer’s update equations in the library’s source code rather than relying on parameter names alone.
 
 ### 2 - Double DQN
