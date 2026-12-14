@@ -297,9 +297,9 @@ Hyperparameter names are not portable between frameworks. “Momentum” in a pa
 
 *<u>Implementation and Hyperparameters</u>*
 
-The next step towards the complete Rainbow DQN architecture is Double DQN ([van Hasselt et al., 2016](https://arxiv.org/abs/1509.06461)). It fixes a problem of the standard DQN target: it takes a `max` over noisy Q values, so it tends to overestimate them.
+The next step towards the complete Rainbow DQN architecture is Double DQN ([van Hasselt et al., 2016](https://arxiv.org/abs/1509.06461)). It fixes a problem of the standard DQN target: it takes a `max` over noisy Q values, so it tends to overestimate them .
 
-The idea is simple: we split the choice of the action and its evaluation. For the target, the online network chooses the best next action, then the target network gives the Q value of this action. The target is then : *r + γ · Q_target(s', argmax_a Q_online(s', a))*.
+The idea is simple: we split the choi ce of the action and its evaluation. For the target, the online network chooses the best next action, then the target network gives the Q value of this action. The target is then : *r + γ · Q_target(s', argmax_a Q_online(s', a))*.
 
 This reduces the overestimation and makes the learning more stable. It costs nothing more, because the two networks already exist in the baseline.
 
